@@ -24,4 +24,4 @@ It uses environment variables (`.env` file) to securely store API keys and sensi
 
 ---
 
-## 📁 Project Structure
+
